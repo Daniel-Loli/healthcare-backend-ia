@@ -1,0 +1,22 @@
+# Byte-compiled / archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales 
+.venv/
+venv/
+env/
+
+# Variables de entorno y secretos 
+.env
+.env.local
+
+
+# Archivos de sistema y logs
+.DS_Store
+*.log
+
+# Configuración de editores (VS Code, Pycharm)
+.vscode/
+.idea/
